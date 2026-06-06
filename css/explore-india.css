@@ -1,0 +1,234 @@
+body{
+
+    margin:0;
+
+    min-height:100vh;
+
+    font-family:Arial, sans-serif;
+
+    background:
+    linear-gradient(
+    rgba(255,255,255,0.70),
+    rgba(255,255,255,0.70)
+    ),
+    url("../images/india-map.png");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-attachment:fixed;
+
+    background-repeat:no-repeat;
+}
+
+/* HERO SECTION */
+
+.hero-content{
+
+    text-align:center;
+
+    padding:80px 20px 60px;
+}
+
+.hero-tag{
+
+    display:inline-block;
+
+    padding:10px 20px;
+
+    border-radius:50px;
+
+    background:
+    rgba(255,255,255,0.35);
+
+    backdrop-filter:blur(10px);
+
+    color:#1e293b;
+
+    font-weight:600;
+
+    box-shadow:
+    0 4px 15px rgba(0,0,0,0.1);
+}
+
+.hero-content h1{
+
+    font-size:72px;
+
+    margin:20px 0 10px;
+
+    color:#0f172a;
+
+    font-weight:700;
+
+    text-shadow:
+    0 4px 15px rgba(255,255,255,0.6);
+}
+
+.hero-content p{
+
+    font-size:22px;
+
+    color:#334155;
+
+    max-width:700px;
+
+    margin:auto;
+
+    line-height:1.6;
+}
+
+/* REGIONS */
+
+.regions{
+
+    width:90%;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+    padding-bottom:60px;
+}
+
+/* CARDS */
+
+.region-card{
+
+    background:
+    rgba(255,255,255,0.82);
+
+    backdrop-filter:
+    blur(12px);
+
+    padding:30px;
+
+    border-radius:25px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.12);
+
+    transition:all 0.3s ease;
+
+    overflow:hidden;
+
+    position:relative;
+}
+
+.region-card:hover{
+
+    transform:
+    translateY(-8px);
+
+    box-shadow:
+    0 20px 40px rgba(0,0,0,0.2);
+}
+
+.region-card h2{
+
+    margin-top:0;
+
+    margin-bottom:15px;
+
+    font-size:36px;
+
+    color:#0f172a;
+}
+
+.region-card p{
+
+    font-size:20px;
+
+    color:#475569;
+
+    margin-bottom:25px;
+
+    line-height:1.5;
+}
+
+/* EXPLORE BUTTON */
+
+.region-card a{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:12px 24px;
+
+    border-radius:12px;
+
+    font-weight:600;
+
+    transition:0.3s;
+}
+
+.region-card a:hover{
+
+    transform:scale(1.05);
+
+    background:#1d4ed8;
+}
+
+/* REGION COLORS */
+
+.south{
+
+    border-left:
+    8px solid #22c55e;
+}
+
+.north{
+
+    border-left:
+    8px solid #3b82f6;
+}
+
+.east{
+
+    border-left:
+    8px solid #8b5cf6;
+}
+
+.west{
+
+    border-left:
+    8px solid #f97316;
+}
+
+.island{
+
+    border-left:
+    8px solid #06b6d4;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .hero-content h1{
+
+        font-size:48px;
+    }
+
+    .hero-content p{
+
+        font-size:18px;
+    }
+
+    .region-card h2{
+
+        font-size:28px;
+    }
+
+}

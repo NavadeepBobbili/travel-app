@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripWeave - Plan Your Trip</title>
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="app-container">
+    <aside class="sidebar">
+
+    <div class="nav-item active"
+    onclick="goHome()">
+        <i class="fa-solid fa-house"></i>
+    </div>
+
+    <div class="nav-item"
+    onclick="openCategories()">
+        <i class="fa-solid fa-layer-group"></i>
+    </div>
+
+    <div class="nav-item"
+    onclick="openHistory()">
+        <i class="fa-solid fa-clock"></i>
+    </div>
+
+    <div class="nav-item"
+    onclick="openPlanner()">
+        <i class="fa-solid fa-calendar"></i>
+    </div>
+
+    <div class="nav-item"
+    onclick="openSettings()">
+        <i class="fa-solid fa-gear"></i>
+    </div>
+
+</aside>
+
+    <div class="main-wrapper">
+        <header class="top-bar">
+            <div class="brand">
+                <span class="logo-icon"><i class="fa-solid fa-route"></i></span>
+                <span class="logo-text">Ytrip</span>
+            </div>
+           <div class="search-container">
+
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+
+                        <input
+                      type="text"
+                   id="searchInput"
+                   placeholder="Search destinations...">
+
+                     <div
+                    id="searchResults"
+                     class="search-results">
+                          </div>
+
+                     </div>
+            <nav class="top-nav">
+                <a href="explore-india.html">Explore</a>
+                <a href="bookings.html">Bookings</a>
+                <a href="support.html">Support</a>
+                
+                <div class="profile-container">
+                       <div class="profile-dropdown" id="profileDropdownBtn">
+    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80" alt="User">
+
+    <span id="headerUserName">
+        Guest User
+    </span>
+
+    <i class="fa-solid fa-chevron-down main-chevron"></i>
+</div>
+
+<div class="dropdown-menu" id="profileDropdownMenu">
+
+    <div class="dropdown-header">
+        Logged In As
+    </div>
+
+    <div class="dropdown-user-info">
+
+        <div class="info-row">
+
+            <i class="fa-solid fa-user"></i>
+
+            <div>
+
+                <span class="label">
+                Full Name
+                </span>
+
+                <span class="value"
+                id="fullName">
+                    Guest User
+                </span>
+
+            </div>
+
+        </div>
+
+        <div class="info-row">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <div>
+
+                <span class="label">
+                Email Address
+                </span>
+
+                <span class="value"
+                id="emailValue">
+                    -
+                </span>
+
+            </div>
+
+        </div>
+
+        <div class="info-row">
+
+            <i class="fa-solid fa-phone"></i>
+
+            <div>
+
+                <span class="label">
+                Mobile Number
+                </span>
+
+                <span class="value"
+                id="phoneValue">
+                    -
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <hr class="dropdown-divider">
+
+    <a href="#"
+    class="dropdown-action-item">
+
+        <i class="fa-solid fa-user-gear"></i>
+
+        Account Settings
+
+    </a>
+
+    <a href="#"
+    onclick="logout()"
+    class="dropdown-action-item text-danger">
+
+        <i class="fa-solid fa-right-from-bracket"></i>
+
+        Sign Out
+
+    </a>
+
+</div>
+                    
+                </div>
+            </nav>
+        </header>
+
+        <div class="dashboard-grid">
+        
+
+    <div class="main-dashboard">
+
+
+        <!-- TRENDING DESTINATIONS -->
+<section class="trending-section">
+
+    <div class="section-header">
+
+        <h2>
+        Trending Destinations
+        </h2>
+
+        <a href="category.html?file=data/destinations.json&title=Trending Destinations">
+
+            View All →
+
+        </a>
+
+    </div>
+
+    <div id="destinationCards" class="category-cards"></div>
+
+    </div>
+
+</section>
+<section class="category-section">
+
+    <div class="section-header">
+
+        <h2>
+        South India
+        </h2>
+
+        <a href="category.html?file=data/south-india.json&title=South India">
+
+            View All →
+
+        </a>
+
+    </div>
+
+   <div id="southCards" class="category-cards"></div>
+</section>
+<section class="category-section">
+
+    <div class="section-header">
+
+        <h2>
+        North India
+        </h2>
+
+        <a href="category.html?file=data/north-india.json&title=North India">
+
+            View All →
+
+        </a>
+
+    </div>
+
+    <div id="northCards" class="category-cards"></div>
+
+</section>
+<section class="category-section">
+
+    <div class="section-header">
+
+        <h2>
+        East India
+        </h2>
+
+        <a href="category.html?file=data/east-india.json&title=East India">
+
+            View All →
+
+        </a>
+
+    </div>
+
+   <div id="eastCards" class="category-cards"></div>
+</section>
+
+<section class="category-section">
+
+    <div class="section-header">
+
+        <h2>
+        West India
+        </h2>
+
+        <a href="category.html?file=data/west-india.json&title=West India">
+
+            View All →
+
+        </a>
+
+    </div>
+
+   <div id="westCards" class="category-cards"></div>
+
+</section>
+
+<section class="category-section">
+
+    <div class="section-header">
+
+        <h2>
+        Islands
+        </h2>
+
+        <a href="category.html?file=data/island.json&title=Islands">
+
+            View All →
+
+        </a>
+
+    </div>
+
+   <div id="islandCards" class="category-cards"></div>
+
+</section>
+     
+
+ </div>
+</div>
+
+<script>
+    const dropdownBtn = document.getElementById('profileDropdownBtn');
+    const dropdownMenu = document.getElementById('profileDropdownMenu');
+
+    dropdownBtn.addEventListener('click', function(event) {
+        event.stopPropagation(); 
+        dropdownMenu.classList.toggle('show-dropdown');
+        dropdownBtn.classList.toggle('active-state');
+    });
+
+    document.addEventListener('click', function(event) {
+        if (!dropdownMenu.contains(event.target) && !dropdownBtn.contains(event.target)) {
+            dropdownMenu.classList.remove('show-dropdown');
+            dropdownBtn.classList.remove('active-state');
+        }
+    });
+</script>
+<script src="js/home.js"></script>
+</body>
+</html>

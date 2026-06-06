@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Settings</title>
+
+    <link
+    rel="stylesheet"
+    href="css/settings.css">
+
+</head>
+
+<body>
+
+    <div class="settings-container">
+
+        <h1 class="page-title">
+            ⚙️ Settings
+        </h1>
+
+        <!-- PROFILE -->
+
+        <div class="settings-card">
+
+            <h2>
+                👤 Profile
+            </h2>
+
+            <div class="profile-item">
+
+                <span>Name</span>
+
+                <strong id="profileName">
+                    -
+                </strong>
+
+            </div>
+
+            <div class="profile-item">
+
+                <span>Email</span>
+
+                <strong id="profileEmail">
+                    -
+                </strong>
+
+            </div>
+
+            <div class="profile-item">
+
+                <span>Phone</span>
+
+                <strong id="profilePhone">
+                    -
+                </strong>
+
+            </div>
+
+        </div>
+
+        <!-- APPEARANCE -->
+
+        <div class="settings-card">
+
+            <h2>
+                🌙 Appearance
+            </h2>
+
+            <div class="theme-buttons">
+
+                <button
+                onclick="enableLightMode()">
+
+                    Light Mode
+
+                </button>
+
+                <button
+                onclick="enableDarkMode()">
+
+                    Dark Mode
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- ABOUT -->
+
+        <div class="settings-card">
+
+            <h2>
+                ℹ️ About App
+            </h2>
+
+            <p>
+                Y-trip Travel Planner
+            </p>
+
+            <p>
+                Version 1.0
+            </p>
+
+            <p>
+                Developed by :slepofobiya & benlvy
+
+            </p>
+
+        </div>
+
+        <!-- LOGOUT -->
+
+        <div class="settings-card">
+
+            <button
+            class="logout-btn"
+            onclick="logout()">
+
+                Logout
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <script
+    src="js/settings.js">
+    </script>
+
+</body>
+
+</html>

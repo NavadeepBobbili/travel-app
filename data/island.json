@@ -1,0 +1,49 @@
+[
+{
+"id":"andaman",
+"name":"Andaman & Nicobar Islands",
+"state":"Andaman & Nicobar Islands",
+"rating":"4.9",
+"price":"24999",
+"image":"images/andaman.jpg",
+"days":"5-7 Days",
+"budgetMin":"15000",
+"budgetMax":"50000",
+"travelCost":{
+"low":"₹3000 - ₹6000",
+"medium":"₹7000 - ₹12000",
+"high":"₹12000 - ₹30000"
+},
+"places":[
+{"name":"Radhanagar Beach","cost":0},
+{"name":"Cellular Jail","cost":100},
+{"name":"Ross Island","cost":200},
+{"name":"Elephant Beach","cost":500},
+{"name":"Baratang Island","cost":800}
+]
+},
+
+{
+"id":"lakshadweep",
+"name":"Lakshadweep",
+"state":"Lakshadweep",
+"rating":"4.9",
+"price":"29999",
+"image":"images/lakshadweep.jpg",
+"days":"5-7 Days",
+"budgetMin":"18000",
+"budgetMax":"60000",
+"travelCost":{
+"low":"₹4000 - ₹7000",
+"medium":"₹8000 - ₹15000",
+"high":"₹15000 - ₹35000"
+},
+"places":[
+{"name":"Agatti Island","cost":500},
+{"name":"Bangaram Island","cost":1000},
+{"name":"Kavaratti Island","cost":300},
+{"name":"Minicoy Island","cost":800},
+{"name":"Marine Museum","cost":100}
+]
+}
+]

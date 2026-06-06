@@ -1,0 +1,130 @@
+{
+  "Andhra Pradesh": {
+
+    "West Godavari": {
+      "Tanuku": "534211",
+      "Tadepalligudem": "534101",
+      "Bhimavaram": "534201",
+      "Palakollu": "534260",
+      "Narasapuram": "534275",
+      "Eluru": "534001"
+    },
+
+    "East Godavari": {
+      "Rajahmundry": "533101",
+      "Kakinada": "533001",
+      "Amalapuram": "533201",
+      "Peddapuram": "533437",
+      "Ravulapalem": "533238"
+    },
+
+    "Krishna": {
+      "Vijayawada": "520001",
+      "Machilipatnam": "521001",
+      "Gudivada": "521301",
+      "Nuzvid": "521201"
+    },
+
+    "Guntur": {
+      "Guntur": "522001",
+      "Tenali": "522201",
+      "Mangalagiri": "522503",
+      "Narasaraopet": "522601"
+    },
+
+    "Prakasam": {
+      "Ongole": "523001",
+      "Chirala": "523155",
+      "Markapur": "523316"
+    },
+
+    "Nellore": {
+      "Nellore": "524001",
+      "Kavali": "524201",
+      "Gudur": "524101"
+    },
+
+    "Chittoor": {
+      "Tirupati": "517501",
+      "Chittoor": "517001",
+      "Madanapalle": "517325",
+      "Puttur": "517583"
+    },
+
+    "Annamayya": {
+      "Rajampet": "516115",
+      "Rayachoti": "516269"
+    },
+
+    "YSR Kadapa": {
+      "Kadapa": "516001",
+      "Proddatur": "516360",
+      "Jammalamadugu": "516434"
+    },
+
+    "Anantapur": {
+      "Anantapur": "515001",
+      "Dharmavaram": "515671",
+      "Hindupur": "515201"
+    },
+
+    "Sri Sathya Sai": {
+      "Puttaparthi": "515134",
+      "Kadiri": "515591"
+    },
+
+    "Kurnool": {
+      "Kurnool": "518001",
+      "Adoni": "518301",
+      "Nandyal": "518501"
+    },
+
+    "Nandyal": {
+      "Nandyal": "518501",
+      "Atmakur": "518422"
+    },
+
+    "Visakhapatnam": {
+      "Visakhapatnam": "530001",
+      "Gajuwaka": "530026",
+      "Anakapalle": "531001"
+    },
+
+    "Anakapalli": {
+      "Anakapalle": "531001",
+      "Narsipatnam": "531116"
+    },
+
+    "Vizianagaram": {
+      "Vizianagaram": "535002",
+      "Bobbili": "535558",
+      "Parvathipuram": "535501"
+    },
+
+    "Parvathipuram Manyam": {
+      "Parvathipuram": "535501",
+      "Salur": "535591"
+    },
+
+    "Srikakulam": {
+      "Srikakulam": "532001",
+      "Palasa": "532221",
+      "Tekkali": "532201"
+    },
+
+    "Bapatla": {
+      "Bapatla": "522101",
+      "Repalle": "522265"
+    },
+
+    "Palnadu": {
+      "Narasaraopet": "522601",
+      "Sattenapalle": "522403"
+    },
+
+    "Konaseema": {
+      "Amalapuram": "533201",
+      "Razole": "533242"
+    }
+  }
+}

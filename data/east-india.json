@@ -1,0 +1,193 @@
+[
+{
+"id":"darjeeling",
+"name":"Darjeeling",
+"state":"West Bengal",
+"rating":"4.8",
+"price":"13999",
+"image":"images/darjeeling.jpg",
+"days":"3-5 Days",
+"budgetMin":"8000",
+"budgetMax":"30000",
+"travelCost":{
+"low":"₹1000 - ₹2500",
+"medium":"₹3000 - ₹7000",
+"high":"₹8000 - ₹18000"
+},
+"places":[
+{"name":"Tiger Hill","cost":100},
+{"name":"Batasia Loop","cost":50},
+{"name":"Darjeeling Himalayan Railway","cost":500},
+{"name":"Peace Pagoda","cost":0},
+{"name":"Padmaja Naidu Zoo","cost":60}
+]
+},
+
+{
+"id":"gangtok",
+"name":"Gangtok",
+"state":"Sikkim",
+"rating":"4.9",
+"price":"14999",
+"image":"images/gangtok.jpg",
+"days":"4-6 Days",
+"budgetMin":"9000",
+"budgetMax":"35000",
+"travelCost":{
+"low":"₹1200 - ₹3000",
+"medium":"₹3500 - ₹8000",
+"high":"₹9000 - ₹22000"
+},
+"places":[
+{"name":"MG Marg","cost":0},
+{"name":"Tsomgo Lake","cost":500},
+{"name":"Nathula Pass","cost":1000},
+{"name":"Rumtek Monastery","cost":50},
+{"name":"Ganesh Tok","cost":0}
+]
+},
+
+{
+"id":"shillong",
+"name":"Shillong",
+"state":"Meghalaya",
+"rating":"4.8",
+"price":"14999",
+"image":"images/shillong.jpg",
+"days":"3-5 Days",
+"budgetMin":"9000",
+"budgetMax":"32000",
+"travelCost":{
+"low":"₹1000 - ₹2500",
+"medium":"₹3500 - ₹7500",
+"high":"₹9000 - ₹20000"
+},
+"places":[
+{"name":"Umiam Lake","cost":100},
+{"name":"Shillong Peak","cost":50},
+{"name":"Elephant Falls","cost":50},
+{"name":"Ward Lake","cost":20},
+{"name":"Police Bazaar","cost":0}
+]
+},
+
+{
+"id":"cherrapunji",
+"name":"Cherrapunji",
+"state":"Meghalaya",
+"rating":"4.9",
+"price":"15999",
+"image":"images/cherrapunji.jpg",
+"days":"3-5 Days",
+"budgetMin":"10000",
+"budgetMax":"35000",
+"travelCost":{
+"low":"₹1200 - ₹3000",
+"medium":"₹3500 - ₹8000",
+"high":"₹10000 - ₹22000"
+},
+"places":[
+{"name":"Nohkalikai Falls","cost":50},
+{"name":"Seven Sisters Falls","cost":50},
+{"name":"Living Root Bridge","cost":100},
+{"name":"Mawsmai Cave","cost":30},
+{"name":"Eco Park","cost":20}
+]
+},
+
+{
+"id":"kaziranga",
+"name":"Kaziranga",
+"state":"Assam",
+"rating":"4.8",
+"price":"16999",
+"image":"images/kaziranga.jpg",
+"days":"3-4 Days",
+"budgetMin":"10000",
+"budgetMax":"38000",
+"travelCost":{
+"low":"₹1200 - ₹3000",
+"medium":"₹4000 - ₹8500",
+"high":"₹10000 - ₹25000"
+},
+"places":[
+{"name":"Jeep Safari","cost":1500},
+{"name":"Elephant Safari","cost":1200},
+{"name":"Kaziranga Orchid Park","cost":100},
+{"name":"Bagori Range","cost":300},
+{"name":"Western Range","cost":300}
+]
+},
+
+{
+"id":"tawang",
+"name":"Tawang",
+"state":"Arunachal Pradesh",
+"rating":"4.9",
+"price":"19999",
+"image":"images/tawang.jpg",
+"days":"5-7 Days",
+"budgetMin":"12000",
+"budgetMax":"45000",
+"travelCost":{
+"low":"₹1500 - ₹3500",
+"medium":"₹4500 - ₹10000",
+"high":"₹12000 - ₹28000"
+},
+"places":[
+{"name":"Tawang Monastery","cost":50},
+{"name":"Sela Pass","cost":100},
+{"name":"Madhuri Lake","cost":150},
+{"name":"Nuranang Falls","cost":50},
+{"name":"War Memorial","cost":0}
+]
+},
+
+{
+"id":"puri",
+"name":"Puri",
+"state":"Odisha",
+"rating":"4.8",
+"price":"9999",
+"image":"images/puri.jpg",
+"days":"2-4 Days",
+"budgetMin":"5000",
+"budgetMax":"22000",
+"travelCost":{
+"low":"₹500 - ₹1500",
+"medium":"₹2000 - ₹5000",
+"high":"₹6000 - ₹14000"
+},
+"places":[
+{"name":"Jagannath Temple","cost":0},
+{"name":"Puri Beach","cost":0},
+{"name":"Golden Beach","cost":0},
+{"name":"Chilika Lake","cost":300},
+{"name":"Lokanath Temple","cost":0}
+]
+},
+
+{
+"id":"konark",
+"name":"Konark",
+"state":"Odisha",
+"rating":"4.8",
+"price":"8999",
+"image":"images/konark.jpg",
+"days":"2-3 Days",
+"budgetMin":"5000",
+"budgetMax":"18000",
+"travelCost":{
+"low":"₹500 - ₹1200",
+"medium":"₹1800 - ₹4500",
+"high":"₹5000 - ₹12000"
+},
+"places":[
+{"name":"Sun Temple","cost":50},
+{"name":"Konark Beach","cost":0},
+{"name":"ASI Museum","cost":20},
+{"name":"Ramachandi Temple","cost":0},
+{"name":"Eco Retreat","cost":500}
+]
+}
+]

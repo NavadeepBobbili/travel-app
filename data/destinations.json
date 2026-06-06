@@ -1,0 +1,120 @@
+[
+{
+"id":"goa",
+"name":"Goa",
+"state":"Goa",
+"rating":"4.7",
+"price":"14999",
+"image":"images/goa.jpg",
+"days":"3-5 Days",
+"budgetMin":"8000",
+"budgetMax":"30000",
+
+
+"travelCost":{
+  "low":"₹500 - ₹1500",
+  "medium":"₹2000 - ₹5000",
+  "high":"₹6000 - ₹15000"
+},
+
+"places":[
+  {"name":"Baga Beach","cost":0},
+  {"name":"Calangute Beach","cost":0},
+  {"name":"Dudhsagar Falls","cost":500},
+  {"name":"Fort Aguada","cost":100},
+  {"name":"Anjuna Beach","cost":0}
+]
+
+
+},
+
+{
+"id":"manali",
+"name":"Manali",
+"state":"Himachal Pradesh",
+"rating":"4.6",
+"price":"18999",
+"image":"images/manali.jpg",
+"days":"4-6 Days",
+"budgetMin":"12000",
+"budgetMax":"40000",
+
+
+"travelCost":{
+  "low":"₹1000 - ₹2500",
+  "medium":"₹3000 - ₹7000",
+  "high":"₹8000 - ₹20000"
+},
+
+"places":[
+  {"name":"Solang Valley","cost":500},
+  {"name":"Rohtang Pass","cost":1000},
+  {"name":"Hadimba Temple","cost":50},
+  {"name":"Mall Road","cost":0},
+  {"name":"Manu Temple","cost":100}
+]
+
+
+},
+
+{
+"id":"kashmir",
+"name":"Kashmir",
+"state":"Jammu & Kashmir",
+"rating":"4.8",
+"price":"25499",
+"image":"images/kashmir.jpg",
+"days":"5-7 Days",
+"budgetMin":"15000",
+"budgetMax":"50000",
+
+
+"travelCost":{
+  "low":"₹1500 - ₹3500",
+  "medium":"₹4000 - ₹9000",
+  "high":"₹10000 - ₹25000"
+},
+
+"places":[
+  {"name":"Dal Lake","cost":500},
+  {"name":"Gulmarg","cost":1500},
+  {"name":"Pahalgam","cost":1000},
+  {"name":"Sonamarg","cost":1200},
+  {"name":"Shalimar Bagh","cost":100}
+]
+
+
+},
+
+{
+"id":"bengaluru",
+"name":"Bengaluru",
+"state":"Karnataka",
+"rating":"4.8",
+"price":"9999",
+"image":"images/bengaluru.jpg",
+"days":"3-5 Days",
+"budgetMin":"5000",
+"budgetMax":"25000",
+
+
+"travelCost":{
+  "low":"₹800 - ₹1500",
+  "medium":"₹2000 - ₹5000",
+  "high":"₹6000 - ₹15000"
+},
+
+"places":[
+  {"name":"Bangalore Palace","cost":250},
+  {"name":"Lalbagh Botanical Garden","cost":50},
+  {"name":"Cubbon Park","cost":0},
+  {"name":"Wonderla","cost":1500},
+  {"name":"ISKCON Temple","cost":100},
+  {"name":"Vidhana Soudha","cost":50},
+  {"name":"Commercial Street","cost":0},
+  {"name":"Nandi Hills","cost":300}
+]
+
+
+}
+]

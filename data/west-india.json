@@ -1,0 +1,169 @@
+[
+{
+"id":"goa",
+"name":"Goa",
+"state":"Goa",
+"rating":"4.7",
+"price":"14999",
+"image":"images/goa.jpg",
+"days":"3-5 Days",
+"budgetMin":"8000",
+"budgetMax":"30000",
+"travelCost":{
+"low":"₹500 - ₹1500",
+"medium":"₹2000 - ₹5000",
+"high":"₹6000 - ₹15000"
+},
+"places":[
+{"name":"Baga Beach","cost":0},
+{"name":"Calangute Beach","cost":0},
+{"name":"Dudhsagar Falls","cost":500},
+{"name":"Fort Aguada","cost":100},
+{"name":"Anjuna Beach","cost":0}
+]
+},
+
+{
+"id":"mumbai",
+"name":"Mumbai",
+"state":"Maharashtra",
+"rating":"4.8",
+"price":"12999",
+"image":"images/mumbai.jpg",
+"days":"3-5 Days",
+"budgetMin":"7000",
+"budgetMax":"35000",
+"travelCost":{
+"low":"₹500 - ₹1500",
+"medium":"₹2500 - ₹6000",
+"high":"₹7000 - ₹18000"
+},
+"places":[
+{"name":"Gateway of India","cost":0},
+{"name":"Marine Drive","cost":0},
+{"name":"Elephanta Caves","cost":200},
+{"name":"Juhu Beach","cost":0},
+{"name":"Siddhivinayak Temple","cost":0}
+]
+},
+
+{
+"id":"pune",
+"name":"Pune",
+"state":"Maharashtra",
+"rating":"4.7",
+"price":"10999",
+"image":"images/pune.jpg",
+"days":"2-4 Days",
+"budgetMin":"6000",
+"budgetMax":"25000",
+"travelCost":{
+"low":"₹500 - ₹1200",
+"medium":"₹1800 - ₹4500",
+"high":"₹5000 - ₹14000"
+},
+"places":[
+{"name":"Shaniwar Wada","cost":100},
+{"name":"Aga Khan Palace","cost":50},
+{"name":"Sinhagad Fort","cost":100},
+{"name":"Pataleshwar Temple","cost":0},
+{"name":"Rajiv Gandhi Zoo","cost":50}
+]
+},
+
+{
+"id":"lonavala",
+"name":"Lonavala",
+"state":"Maharashtra",
+"rating":"4.8",
+"price":"9999",
+"image":"images/lonavala.jpg",
+"days":"2-3 Days",
+"budgetMin":"5000",
+"budgetMax":"22000",
+"travelCost":{
+"low":"₹500 - ₹1200",
+"medium":"₹1500 - ₹3500",
+"high":"₹5000 - ₹12000"
+},
+"places":[
+{"name":"Tiger Point","cost":0},
+{"name":"Bhushi Dam","cost":50},
+{"name":"Karla Caves","cost":100},
+{"name":"Rajmachi Fort","cost":100},
+{"name":"Lonavala Lake","cost":0}
+]
+},
+
+{
+"id":"mahabaleshwar",
+"name":"Mahabaleshwar",
+"state":"Maharashtra",
+"rating":"4.8",
+"price":"11999",
+"image":"images/mahabaleshwar.jpg",
+"days":"2-4 Days",
+"budgetMin":"7000",
+"budgetMax":"25000",
+"travelCost":{
+"low":"₹600 - ₹1500",
+"medium":"₹2000 - ₹4500",
+"high":"₹6000 - ₹14000"
+},
+"places":[
+{"name":"Venna Lake","cost":100},
+{"name":"Arthur Seat Point","cost":50},
+{"name":"Elephant Head Point","cost":0},
+{"name":"Lingmala Falls","cost":50},
+{"name":"Mapro Garden","cost":0}
+]
+},
+
+{
+"id":"dwarka",
+"name":"Dwarka",
+"state":"Gujarat",
+"rating":"4.8",
+"price":"9999",
+"image":"images/dwarka.jpg",
+"days":"2-4 Days",
+"budgetMin":"5000",
+"budgetMax":"22000",
+"travelCost":{
+"low":"₹500 - ₹1200",
+"medium":"₹1800 - ₹4500",
+"high":"₹5000 - ₹14000"
+},
+"places":[
+{"name":"Dwarkadhish Temple","cost":0},
+{"name":"Bet Dwarka","cost":100},
+{"name":"Rukmini Temple","cost":0},
+{"name":"Sudama Setu","cost":20},
+{"name":"Dwarka Beach","cost":0}
+]
+},
+
+{
+"id":"somnath",
+"name":"Somnath",
+"state":"Gujarat",
+"rating":"4.9",
+"price":"9999",
+"image":"images/somnath.jpg",
+"days":"2-3 Days",
+"budgetMin":"5000",
+"budgetMax":"20000",
+"travelCost":{
+"low":"₹500 - ₹1200",
+"medium":"₹1800 - ₹4500",
+"high":"₹5000 - ₹14000"
+},
+"places":[
+{"name":"Somnath Temple","cost":0},
+{"name":"Triveni Sangam","cost":0},
+{"name":"Bhalka Tirth","cost":0},
+{"name":"Somnath Beach","cost":0},
+{"name":"Light and Sound Show","cost":100}
+]
+}
+]

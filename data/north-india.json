@@ -1,0 +1,432 @@
+[
+{
+"id":"manali",
+"name":"Manali",
+"state":"Himachal Pradesh",
+"rating":"4.6",
+"price":"18999",
+"image":"images/manali.jpg",
+"days":"4-6 Days",
+"budgetMin":"12000",
+"budgetMax":"40000",
+"travelCost":{
+"low":"₹1000 - ₹2500",
+"medium":"₹3000 - ₹7000",
+"high":"₹8000 - ₹20000"
+},
+"places":[
+{"name":"Solang Valley","cost":500},
+{"name":"Rohtang Pass","cost":1000},
+{"name":"Hadimba Temple","cost":50},
+{"name":"Mall Road","cost":0},
+{"name":"Manu Temple","cost":100}
+]
+},
+
+{
+"id":"kashmir",
+"name":"Kashmir",
+"state":"Jammu & Kashmir",
+"rating":"4.8",
+"price":"25499",
+"image":"images/kashmir.jpg",
+"days":"5-7 Days",
+"budgetMin":"15000",
+"budgetMax":"50000",
+"travelCost":{
+"low":"₹1500 - ₹3500",
+"medium":"₹4000 - ₹9000",
+"high":"₹10000 - ₹25000"
+},
+"places":[
+{"name":"Dal Lake","cost":500},
+{"name":"Gulmarg","cost":1500},
+{"name":"Pahalgam","cost":1000},
+{"name":"Sonamarg","cost":1200},
+{"name":"Shalimar Bagh","cost":100}
+]
+},
+
+{
+"id":"shimla",
+"name":"Shimla",
+"state":"Himachal Pradesh",
+"rating":"4.7",
+"price":"16999",
+"image":"images/shimla.jpg",
+"days":"3-5 Days",
+"budgetMin":"10000",
+"budgetMax":"35000",
+"travelCost":{
+"low":"₹1000 - ₹2500",
+"medium":"₹3000 - ₹7000",
+"high":"₹8000 - ₹18000"
+},
+"places":[
+{"name":"Mall Road","cost":0},
+{"name":"Jakhoo Temple","cost":50},
+{"name":"Kufri","cost":300},
+{"name":"Christ Church","cost":0},
+{"name":"The Ridge","cost":0}
+]
+},
+
+{
+"id":"dharamshala",
+"name":"Dharamshala",
+"state":"Himachal Pradesh",
+"rating":"4.8",
+"price":"14999",
+"image":"images/dharamshala.jpg",
+"days":"3-5 Days",
+"budgetMin":"9000",
+"budgetMax":"30000",
+"travelCost":{
+"low":"₹1000 - ₹2200",
+"medium":"₹2500 - ₹6000",
+"high":"₹7000 - ₹17000"
+},
+"places":[
+{"name":"McLeod Ganj","cost":0},
+{"name":"Bhagsu Falls","cost":50},
+{"name":"Dalai Lama Temple","cost":0},
+{"name":"Triund Trek","cost":500},
+{"name":"Naddi View Point","cost":0}
+]
+},
+
+{
+"id":"dalhousie",
+"name":"Dalhousie",
+"state":"Himachal Pradesh",
+"rating":"4.7",
+"price":"13999",
+"image":"images/dalhousie.jpg",
+"days":"3-4 Days",
+"budgetMin":"8000",
+"budgetMax":"28000",
+"travelCost":{
+"low":"₹1000 - ₹2200",
+"medium":"₹2500 - ₹6000",
+"high":"₹7000 - ₹17000"
+},
+"places":[
+{"name":"Khajjiar","cost":100},
+{"name":"Panchpula","cost":50},
+{"name":"St Johns Church","cost":0},
+{"name":"Dainkund Peak","cost":100},
+{"name":"Satdhara Falls","cost":50}
+]
+},
+
+{
+"id":"leh",
+"name":"Leh",
+"state":"Ladakh",
+"rating":"4.9",
+"price":"29999",
+"image":"images/leh.jpg",
+"days":"6-8 Days",
+"budgetMin":"18000",
+"budgetMax":"60000",
+"travelCost":{
+"low":"₹3000 - ₹6000",
+"medium":"₹7000 - ₹12000",
+"high":"₹12000 - ₹30000"
+},
+"places":[
+{"name":"Pangong Lake","cost":500},
+{"name":"Magnetic Hill","cost":0},
+{"name":"Shanti Stupa","cost":0},
+{"name":"Nubra Valley","cost":1000},
+{"name":"Leh Palace","cost":100}
+]
+},
+
+{
+"id":"srinagar",
+"name":"Srinagar",
+"state":"Jammu & Kashmir",
+"rating":"4.8",
+"price":"22999",
+"image":"images/srinagar.jpg",
+"days":"4-6 Days",
+"budgetMin":"14000",
+"budgetMax":"45000",
+"travelCost":{
+"low":"₹1500 - ₹3500",
+"medium":"₹4000 - ₹9000",
+"high":"₹10000 - ₹25000"
+},
+"places":[
+{"name":"Dal Lake","cost":500},
+{"name":"Mughal Gardens","cost":100},
+{"name":"Shankaracharya Temple","cost":50},
+{"name":"Nishat Bagh","cost":100},
+{"name":"Hazratbal Shrine","cost":0}
+]
+},
+
+{
+"id":"gulmarg",
+"name":"Gulmarg",
+"state":"Jammu & Kashmir",
+"rating":"4.9",
+"price":"24999",
+"image":"images/gulmarg.jpg",
+"days":"3-5 Days",
+"budgetMin":"15000",
+"budgetMax":"50000",
+"travelCost":{
+"low":"₹1500 - ₹3500",
+"medium":"₹4000 - ₹9000",
+"high":"₹10000 - ₹25000"
+},
+"places":[
+{"name":"Gulmarg Gondola","cost":1200},
+{"name":"Apharwat Peak","cost":500},
+{"name":"Golf Course","cost":300},
+{"name":"St Mary Church","cost":0},
+{"name":"Maharani Temple","cost":0}
+]
+},
+
+{
+"id":"pahalgam",
+"name":"Pahalgam",
+"state":"Jammu & Kashmir",
+"rating":"4.8",
+"price":"21999",
+"image":"images/pahalgam.jpg",
+"days":"3-5 Days",
+"budgetMin":"13000",
+"budgetMax":"45000",
+"travelCost":{
+"low":"₹1500 - ₹3500",
+"medium":"₹4000 - ₹9000",
+"high":"₹10000 - ₹25000"
+},
+"places":[
+{"name":"Betaab Valley","cost":100},
+{"name":"Aru Valley","cost":100},
+{"name":"Baisaran Valley","cost":200},
+{"name":"Lidder River","cost":0},
+{"name":"Mamleshwar Temple","cost":0}
+]
+},
+{
+"id":"jaipur",
+"name":"Jaipur",
+"state":"Rajasthan",
+"rating":"4.8",
+"price":"12999",
+"image":"images/jaipur.jpg",
+"days":"3-5 Days",
+"budgetMin":"7000",
+"budgetMax":"30000",
+"travelCost":{
+"low":"₹800 - ₹2000",
+"medium":"₹2500 - ₹6000",
+"high":"₹7000 - ₹18000"
+},
+"places":[
+{"name":"Amber Fort","cost":500},
+{"name":"Hawa Mahal","cost":200},
+{"name":"City Palace","cost":700},
+{"name":"Jantar Mantar","cost":200},
+{"name":"Nahargarh Fort","cost":300}
+]
+},
+
+{
+"id":"udaipur",
+"name":"Udaipur",
+"state":"Rajasthan",
+"rating":"4.9",
+"price":"14999",
+"image":"images/udaipur.jpg",
+"days":"3-5 Days",
+"budgetMin":"9000",
+"budgetMax":"35000",
+"travelCost":{
+"low":"₹1000 - ₹2200",
+"medium":"₹3000 - ₹7000",
+"high":"₹8000 - ₹20000"
+},
+"places":[
+{"name":"City Palace","cost":400},
+{"name":"Lake Pichola","cost":300},
+{"name":"Fateh Sagar Lake","cost":0},
+{"name":"Sajjangarh Palace","cost":150},
+{"name":"Jag Mandir","cost":300}
+]
+},
+
+{
+"id":"jaisalmer",
+"name":"Jaisalmer",
+"state":"Rajasthan",
+"rating":"4.8",
+"price":"15999",
+"image":"images/jaisalmer.jpg",
+"days":"3-5 Days",
+"budgetMin":"10000",
+"budgetMax":"38000",
+"travelCost":{
+"low":"₹1000 - ₹2500",
+"medium":"₹3500 - ₹8000",
+"high":"₹9000 - ₹22000"
+},
+"places":[
+{"name":"Jaisalmer Fort","cost":250},
+{"name":"Patwon Ki Haveli","cost":150},
+{"name":"Sam Sand Dunes","cost":1000},
+{"name":"Gadisar Lake","cost":100},
+{"name":"Desert Safari","cost":1500}
+]
+},
+
+{
+"id":"agra",
+"name":"Agra",
+"state":"Uttar Pradesh",
+"rating":"4.8",
+"price":"11999",
+"image":"images/agra.jpg",
+"days":"2-4 Days",
+"budgetMin":"6000",
+"budgetMax":"25000",
+"travelCost":{
+"low":"₹500 - ₹1500",
+"medium":"₹2000 - ₹5000",
+"high":"₹6000 - ₹15000"
+},
+"places":[
+{"name":"Taj Mahal","cost":250},
+{"name":"Agra Fort","cost":150},
+{"name":"Mehtab Bagh","cost":100},
+{"name":"Fatehpur Sikri","cost":200},
+{"name":"Itmad-ud-Daulah","cost":100}
+]
+},
+
+{
+"id":"varanasi",
+"name":"Varanasi",
+"state":"Uttar Pradesh",
+"rating":"4.8",
+"price":"9999",
+"image":"images/varanasi.jpg",
+"days":"2-4 Days",
+"budgetMin":"5000",
+"budgetMax":"22000",
+"travelCost":{
+"low":"₹500 - ₹1200",
+"medium":"₹1800 - ₹4500",
+"high":"₹5000 - ₹14000"
+},
+"places":[
+{"name":"Kashi Vishwanath Temple","cost":0},
+{"name":"Dashashwamedh Ghat","cost":0},
+{"name":"Assi Ghat","cost":0},
+{"name":"Sarnath","cost":100},
+{"name":"Ganga Aarti","cost":0}
+]
+},
+
+{
+"id":"rishikesh",
+"name":"Rishikesh",
+"state":"Uttarakhand",
+"rating":"4.8",
+"price":"10999",
+"image":"images/rishikesh.jpg",
+"days":"2-4 Days",
+"budgetMin":"6000",
+"budgetMax":"25000",
+"travelCost":{
+"low":"₹500 - ₹1500",
+"medium":"₹2000 - ₹5000",
+"high":"₹6000 - ₹15000"
+},
+"places":[
+{"name":"Laxman Jhula","cost":0},
+{"name":"Ram Jhula","cost":0},
+{"name":"Triveni Ghat","cost":0},
+{"name":"River Rafting","cost":1200},
+{"name":"Neer Garh Waterfall","cost":100}
+]
+},
+
+{
+"id":"haridwar",
+"name":"Haridwar",
+"state":"Uttarakhand",
+"rating":"4.7",
+"price":"8999",
+"image":"images/haridwar.jpg",
+"days":"2-3 Days",
+"budgetMin":"5000",
+"budgetMax":"18000",
+"travelCost":{
+"low":"₹500 - ₹1200",
+"medium":"₹1800 - ₹4000",
+"high":"₹5000 - ₹12000"
+},
+"places":[
+{"name":"Har Ki Pauri","cost":0},
+{"name":"Mansa Devi Temple","cost":100},
+{"name":"Chandi Devi Temple","cost":100},
+{"name":"Bharat Mata Mandir","cost":0},
+{"name":"Ganga Aarti","cost":0}
+]
+},
+
+{
+"id":"amritsar",
+"name":"Amritsar",
+"state":"Punjab",
+"rating":"4.9",
+"price":"10999",
+"image":"images/amritsar.jpg",
+"days":"2-4 Days",
+"budgetMin":"6000",
+"budgetMax":"25000",
+"travelCost":{
+"low":"₹500 - ₹1500",
+"medium":"₹2000 - ₹5000",
+"high":"₹6000 - ₹15000"
+},
+"places":[
+{"name":"Golden Temple","cost":0},
+{"name":"Jallianwala Bagh","cost":0},
+{"name":"Wagah Border","cost":0},
+{"name":"Partition Museum","cost":50},
+{"name":"Durgiana Temple","cost":0}
+]
+},
+
+{
+"id":"nainital",
+"name":"Nainital",
+"state":"Uttarakhand",
+"rating":"4.8",
+"price":"12999",
+"image":"images/nainital.jpg",
+"days":"3-5 Days",
+"budgetMin":"7000",
+"budgetMax":"28000",
+"travelCost":{
+"low":"₹800 - ₹1800",
+"medium":"₹2500 - ₹5500",
+"high":"₹7000 - ₹17000"
+},
+"places":[
+{"name":"Naini Lake","cost":200},
+{"name":"Snow View Point","cost":150},
+{"name":"Naina Devi Temple","cost":0},
+{"name":"Tiffin Top","cost":100},
+{"name":"Eco Cave Gardens","cost":60}
+]
+}
+]

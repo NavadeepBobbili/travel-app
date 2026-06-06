@@ -1,0 +1,91 @@
+body{
+
+    margin:0;
+    padding:40px;
+
+    font-family:'Segoe UI',sans-serif;
+
+    background:#f4f7fb;
+}
+
+.container{
+
+    max-width:1200px;
+    margin:auto;
+}
+
+.page-title{
+
+    font-size:42px;
+
+    color:#1e293b;
+
+    margin-bottom:30px;
+}
+
+.bookings-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fill,minmax(320px,1fr));
+
+    gap:25px;
+}
+
+.booking-card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 10px 30px
+    rgba(0,0,0,0.08);
+
+    transition:0.3s;
+}
+
+.booking-card:hover{
+
+    transform:
+    translateY(-8px);
+}
+
+.booking-card h2{
+
+    color:#2563eb;
+
+    margin-top:0;
+}
+
+.booking-card p{
+
+    color:#64748b;
+
+    margin:10px 0;
+}
+
+.amount{
+
+    color:#22c55e;
+
+    font-size:24px;
+
+    font-weight:bold;
+}
+
+.empty-box{
+
+    background:white;
+
+    padding:40px;
+
+    text-align:center;
+
+    border-radius:20px;
+
+    color:#64748b;
+}
