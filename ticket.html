@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Travel Ticket</title>
+
+    <link rel="stylesheet"
+    href="css/ticket.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="ticket-page">
+
+    <h1 class="page-title">
+
+        <i class="fa-solid fa-train"></i>
+
+        Travel Ticket
+
+        <i class="fa-solid fa-plane"></i>
+
+    </h1>
+
+    <!-- SUMMARY CARD -->
+
+    <div class="summary-card">
+
+        <h2>
+
+            <i class="fa-solid fa-clipboard-list"></i>
+
+            Trip Summary
+
+        </h2>
+
+        <div class="summary-grid">
+
+            <div>
+
+                <p>
+                    <strong>Destination</strong>
+                </p>
+
+                <span id="destination"></span>
+
+            </div>
+
+            <div>
+
+                <p>
+                    <strong>From</strong>
+                </p>
+
+                <span id="fromTown"></span>
+
+            </div>
+
+            <div>
+
+                <p>
+                    <strong>Travelers</strong>
+                </p>
+
+                <span id="travellers"></span>
+
+            </div>
+
+            <div>
+
+                <p>
+                    <strong>Budget Type</strong>
+                </p>
+
+                <span id="budgetType"></span>
+
+            </div>
+
+            <div>
+
+                <p>
+                    <strong>Start Date</strong>
+                </p>
+
+                <span id="startDate"></span>
+
+            </div>
+
+            <div>
+
+                <p>
+                    <strong>End Date</strong>
+                </p>
+
+                <span id="endDate"></span>
+
+            </div>
+
+            <div>
+
+                <p>
+                    <strong>Price Per Ticket</strong>
+                </p>
+
+                ₹<span id="singlePrice"></span>
+
+            </div>
+
+            <div>
+
+                <p>
+                    <strong>Total Amount</strong>
+                </p>
+
+                ₹<span id="totalAmount"></span>
+
+            </div>
+
+        </div>
+
+        <div class="success-banner">
+
+            <i class="fa-solid fa-circle-check"></i>
+
+            Your booking is confirmed.
+            Have a safe journey!
+
+        </div>
+
+    </div>
+
+    <!-- TICKETS -->
+
+    <h2 class="ticket-heading">
+
+        <i class="fa-solid fa-ticket"></i>
+
+        Your Tickets
+
+    </h2>
+
+    <div id="ticketsContainer">
+
+    </div>
+
+    <!-- ACTION BUTTONS -->
+
+    <div class="ticket-actions">
+
+        <button
+        onclick="window.print()">
+
+            <i class="fa-solid fa-print"></i>
+
+            Print All Tickets
+
+        </button>
+
+    </div>
+
+</div>
+
+<script src="js/ticket.js"></script>
+
+</body>
+
+</html>

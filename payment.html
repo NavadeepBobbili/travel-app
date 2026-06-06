@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+YTrip Payment
+</title>
+
+<link rel="stylesheet"
+href="css/payment.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="payment-container">
+
+    <div class="header">
+
+        <h1>
+
+            YTrip
+
+        </h1>
+
+        <p>
+
+            Secure Travel Payment
+
+        </p>
+
+    </div>
+
+    <div class="payment-card">
+
+        <h2>
+
+            Booking Summary
+
+        </h2>
+
+        <div class="details">
+
+            <p>
+                Destination :
+                <span id="destination"></span>
+            </p>
+
+            <p>
+                Travelers :
+                <span id="travellers"></span>
+            </p>
+
+            <p>
+                Travel Type :
+                <span id="travelType"></span>
+            </p>
+
+            <p>
+                Start Date :
+                <span id="startDate"></span>
+            </p>
+
+            <p>
+                Total Amount :
+                ₹<span id="amount"></span>
+            </p>
+
+        </div>
+
+        <div class="qr-section">
+
+            <h3>
+
+                Scan & Pay
+
+            </h3>
+
+            <img
+            src="https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=YTripPayment"
+            class="qr-image">
+
+            <p>
+
+                UPI ID :
+                payments@ytrip
+
+            </p>
+
+        </div>
+
+        <button
+        onclick="paymentSuccess()">
+
+            I Have Paid
+
+        </button>
+
+    </div>
+
+</div>
+
+<div
+id="successModal"
+class="modal">
+
+    <div class="modal-content">
+
+        <i class="fa-solid fa-circle-check"></i>
+
+        <h2>
+
+            Payment Successful
+
+        </h2>
+
+        <p>
+
+            Booking ID
+
+        </p>
+
+        <h3
+        id="bookingId">
+
+        </h3>
+
+        <button
+        onclick="goToTicket()">
+
+            View Ticket
+
+        </button>
+
+    </div>
+
+</div>
+
+<script src="js/payment.js"></script>
+
+</body>
+
+</html>

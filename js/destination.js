@@ -1,4 +1,5 @@
 let selectedDestination = null;
+let selectedTransportType = "";
 const params = new URLSearchParams(window.location.search);
 const destinationId = params.get("id");
 
@@ -347,38 +348,42 @@ readonly>
         </button>
 
         <div id="result"></div>
+        <div id="actionButtons"></div>
 
     </section>
 
     `;
 
-    document
-    .querySelectorAll(".transport-card")
-    .forEach(card => {
+   document
+.querySelectorAll(".transport-card")
+.forEach(card => {
 
-        card.addEventListener("click", () => {
+    card.addEventListener("click", () => {
 
-            document
-            .querySelectorAll(".transport-card")
-            .forEach(item => {
+        document
+        .querySelectorAll(".transport-card")
+        .forEach(item => {
 
-                item.classList.remove(
-                "selected");
-
-            });
-
-            card.classList.add(
+            item.classList.remove(
             "selected");
-
-            document
-            .getElementById(
-            "selectedTransportCost")
-            .value =
-            card.dataset.cost;
 
         });
 
+        card.classList.add(
+        "selected");
+
+        document
+        .getElementById(
+        "selectedTransportCost"
+        ).value =
+        card.dataset.cost;
+
+        selectedTransportType =
+        card.querySelector("h3").innerText;
+
     });
+
+});
     document
 .querySelectorAll(
 ".selectable-card")
@@ -666,24 +671,38 @@ function calculateTrip(){
 
      const trip = {
 
-    destination:
-    selectedDestination.name,
+destination:
+selectedDestination.name,
 
-    totalCost:
-    total,
+totalCost:
+total,
 
-    startDate:
-    startDate,
+startDate:
+startDate,
 
-    endDate:
-    endDate,
+endDate:
+endDate,
 
-    travellers:
-    travellers,
+travellers:
+travellers,
 
-    currentTown:
-    currentTown
+currentTown:
+currentTown,
 
+hotelCost:
+hotelCost,
+
+foodCost:
+foodCost,
+
+transportCost:
+transportCost,
+
+attractionCost:
+attractionCost,
+
+transportType:
+selectedTransportType
 };
 
 const history =
@@ -700,6 +719,74 @@ localStorage.setItem(
 "tripHistory",
 JSON.stringify(history)
 );
+showActionButtons();
+
+}
+
+function showActionButtons(){
+
+document.getElementById(
+"actionButtons"
+).innerHTML = `
+
+<div style="
+margin-top:20px;
+display:flex;
+justify-content:center;
+">
+
+<button
+onclick="doPayment()"
+class="calculate-btn">
+
+Do Payment
+
+</button>
+
+</div>
+
+`;
+
+}
+
+function doPayment(){
+
+const history = JSON.parse(
+localStorage.getItem(
+"tripHistory"
+));
+
+const latestTrip =
+history[history.length - 1];
+
+localStorage.setItem(
+"paymentTrip",
+JSON.stringify(latestTrip)
+);
+
+window.location.href =
+"payment.html";
+
+}
+
+function viewTicket(){
+
+const history = JSON.parse(
+localStorage.getItem(
+"tripHistory"
+)
+);
+
+const latestTrip =
+history[history.length - 1];
+
+localStorage.setItem(
+"currentTicket",
+JSON.stringify(latestTrip)
+);
+
+window.location.href =
+"ticket.html";
 
 }
 
